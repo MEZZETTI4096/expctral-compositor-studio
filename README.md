@@ -11,6 +11,9 @@ Este repositório guarda só o build estático publicado no GitHub Pages. O cód
 - Montar a cena: objetos, câmera e luz, com hierarquia e visibilidade.
 - Animar posição, rotação, escala e opacidade com chaves (step, linear, bezier e hermite).
 - Importar efeitos do Prism Studio (`.exp`): há dois exemplos na barra de cima.
+- Pôr efeitos em sequência: início e fim de cada clipe, fade de entrada e saída e modo de repetição no painel da direita.
+- Trocar a vista entre palco, palco com linha do tempo e só linha do tempo (botões na barra de cima ou teclas 1, 2 e 3).
+- Continuar de onde parou: a composição fica guardada neste navegador e volta ao reabrir a página.
 - Exportar o código TypeScript da composição e um flipbook em PNG.
 
 Precisa de um navegador com WebGPU (Chrome ou Edge atualizados).
