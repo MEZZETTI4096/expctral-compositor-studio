@@ -1,0 +1,23 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Comparar quadros</title>
+<style>:root{color-scheme:dark;--fundo:#0a0b0e;--texto:#d6d9df;--apagado:#8b93a1;--linha:#262a33;--destaque:#06b6d4}*{box-sizing:border-box}body{background:var(--fundo);color:var(--texto);margin:0;padding:16px;font:15px/1.5 system-ui,sans-serif}main{max-width:680px;margin:0 auto}h1{margin:0 0 4px;font-size:20px;font-weight:600}p{color:var(--apagado);margin:6px 0}label{margin:12px 0 4px;display:block}input[type=file]{font:inherit;color:var(--texto);max-width:100%}dl{font-variant-numeric:tabular-nums;grid-template-columns:max-content 1fr;gap:4px 12px;display:grid}dt{color:var(--apagado)}dd{margin:0}canvas{border:1px solid var(--linha);background:#000;border-radius:6px;width:100%;max-width:640px;margin-top:12px;display:block}:focus-visible{outline:2px solid var(--destaque);outline-offset:2px}</style>
+  <script type="module" crossorigin src="./assets/comparar-Dp5Hbqej.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+</head>
+<body>
+<main>
+  <h1>Comparar dois quadros</h1>
+  <p>Escolha o PNG baixado em cada aparelho (mesmo instante e mesma semente). A comparação acontece aqui na página; nada é enviado.</p>
+  <label for="a">Quadro do aparelho A</label><input id="a" type="file" accept="image/png">
+  <label for="b">Quadro do aparelho B</label><input id="b" type="file" accept="image/png">
+  <dl id="resultado" aria-live="polite"></dl>
+  <canvas id="diferenca" width="640" height="360" hidden aria-label="Mapa das diferenças: claro onde os quadros diferem"></canvas>
+</main>
+</body>
+</html>

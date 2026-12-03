@@ -1,0 +1,33 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Sincronia</title>
+<style>:root{color-scheme:dark;--fundo:#0a0b0e;--texto:#d6d9df;--apagado:#8b93a1;--linha:#262a33;--destaque:#06b6d4}*{box-sizing:border-box}body{background:var(--fundo);color:var(--texto);margin:0;padding:16px;font:15px/1.5 system-ui,sans-serif}main{max-width:680px;margin:0 auto}h1{margin:0 0 4px;font-size:20px;font-weight:600}p{color:var(--apagado);margin:6px 0}canvas{aspect-ratio:16/9;border:1px solid var(--linha);background:#000;border-radius:6px;width:100%;max-width:640px;margin:12px 0;display:block}dl{font-variant-numeric:tabular-nums;grid-template-columns:max-content 1fr;gap:4px 12px;margin:8px 0;display:grid}dt{color:var(--apagado)}dd{overflow-wrap:anywhere;margin:0}.acoes{flex-wrap:wrap;gap:8px;margin:12px 0;display:flex}button,a.botao{font:inherit;color:var(--texto);border:1px solid var(--linha);cursor:pointer;background:#161a21;border-radius:6px;align-items:center;min-height:44px;padding:8px 12px;text-decoration:none;display:inline-flex}button:hover,a.botao:hover{border-color:var(--destaque)}:focus-visible{outline:2px solid var(--destaque);outline-offset:2px}output{color:var(--destaque)}</style>
+  <script type="module" crossorigin src="./assets/index-B2z8Trgn.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+</head>
+<body>
+<main>
+  <h1>Sincronia</h1>
+  <p>Dois aparelhos com o mesmo link mostram o mesmo efeito ao mesmo tempo: o instante sai do relógio (<code>t0</code>) e os sorteios saem da semente. Sem estado guardado entre quadros.</p>
+  <canvas id="palco" width="640" height="360" aria-label="Efeito tocando"></canvas>
+  <dl>
+    <dt>Sessão</dt><dd id="sessao">—</dd>
+    <dt>Instante</dt><dd id="instante">—</dd>
+    <dt>Desenho</dt><dd id="backend">—</dd>
+    <dt>Impressão</dt><dd id="hash">—</dd>
+  </dl>
+  <div class="acoes">
+    <button type="button" id="copiar">Copiar o link desta sessão</button>
+    <button type="button" id="nova">Nova sessão (começa em 5 s)</button>
+    <button type="button" id="baixar" hidden>Baixar o quadro (PNG)</button>
+    <a class="botao" href="./comparar.html">Comparar dois quadros</a>
+  </div>
+  <output id="status" aria-live="polite"></output>
+</main>
+</body>
+</html>
